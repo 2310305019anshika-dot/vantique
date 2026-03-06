@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vantique — Rule Your Style | Premium Accessories</title>
+    <meta name="description"
+        content="Vantique is a premium accessory brand crafting bold, luxurious watches, rings, bracelets, and sunglasses for those who rule their style." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Floating particles canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- ======== NAVBAR ======== -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="nav-logo">Vantique</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#featured">Shop</a></li>
+            <li><a href="#brand-story">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="btn-gravity" id="btn-gravity">⚡ Break Gravity</button>
+    </nav>
+
+    <!-- ======== HERO ======== -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <p class="hero-eyebrow">EST. 2024 — LUXURY REDEFINED</p>
+            <h1 class="hero-title">
+                VANTIQUE<br /><span class="hero-accent">RULE YOUR STYLE.</span>
+            </h1>
+            <p class="hero-sub">Bold accessories for those who refuse to blend in. Crafted with precision. Worn with
+                power.</p>
+            <a href="#featured" class="btn-primary">Shop the Power</a>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- ======== FEATURED ACCESSORIES ======== -->
+    <section class="section featured" id="featured">
+        <div class="container">
+            <h2 class="section-title reveal">Featured Accessories</h2>
+            <p class="section-subtitle reveal">Handpicked icons of boldness, precision, and prestige.</p>
+            <div class="products-grid">
+                <div class="product-card reveal" id="product-1">
+                    <div class="product-img-wrap">
+                        <img src="images/product-1.png" alt="The Kingmaker Watch" />
+                    </div>
+                    <h3>The Kingmaker</h3>
+                    <p class="product-type">Chronograph Watch</p>
+                    <p class="product-price">$2,450</p>
+                </div>
+                <div class="product-card reveal" id="product-2">
+                    <div class="product-img-wrap">
+                        <img src="images/product-2.png" alt="Sovereign Ring" />
+                    </div>
+                    <h3>Sovereign</h3>
+                    <p class="product-type">Statement Ring</p>
+                    <p class="product-price">$890</p>
+                </div>
+                <div class="product-card reveal" id="product-3">
+                    <div class="product-img-wrap">
+                        <img src="images/product-3.png" alt="Eclipse Shades" />
+                    </div>
+                    <h3>Eclipse</h3>
+                    <p class="product-type">Aviator Sunglasses</p>
+                    <p class="product-price">$1,200</p>
+                </div>
+                <div class="product-card reveal" id="product-4">
+                    <div class="product-img-wrap">
+                        <img src="images/product-4.png" alt="Titan Chain Bracelet" />
+                    </div>
+                    <h3>Titan Chain</h3>
+                    <p class="product-type">Bracelet</p>
+                    <p class="product-price">$1,650</p>
+                </div>
+                <div class="product-card reveal" id="product-5">
+                    <div class="product-img-wrap">
+                        <img src="images/product-5.png" alt="Noir Onyx Watch" />
+                    </div>
+                    <h3>Noir Onyx</h3>
+                    <p class="product-type">Dress Watch</p>
+                    <p class="product-price">$3,100</p>
+                </div>
+                <div class="product-card reveal" id="product-6">
+                    <div class="product-img-wrap">
+                        <img src="images/product-6.png" alt="Vanguard Cuff" />
+                    </div>
+                    <h3>Vanguard</h3>
+                    <p class="product-type">Leather Cuff</p>
+                    <p class="product-price">$780</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== COLLECTIONS ======== -->
+    <section class="section collections" id="collections">
+        <div class="container">
+            <h2 class="section-title reveal">Our Collections</h2>
+            <p class="section-subtitle reveal">Three worlds. One philosophy: unapologetic luxury.</p>
+            <div class="collections-grid">
+                <div class="collection-panel reveal" id="collection-royal">
+                    <div class="collection-overlay"></div>
+                    <div class="collection-content">
+                        <h3>Royal Collection</h3>
+                        <p>Heritage-inspired opulence. Gold, onyx, and old-world craftsmanship meet modern audacity.</p>
+                        <a href="#" class="btn-outline">Explore</a>
+                    </div>
+                </div>
+                <div class="collection-panel reveal" id="collection-minimal">
+                    <div class="collection-overlay"></div>
+                    <div class="collection-content">
+                        <h3>Minimal Elite</h3>
+                        <p>Clean lines, muted metals, and a whisper of power. For the quietly commanding.</p>
+                        <a href="#" class="btn-outline">Explore</a>
+                    </div>
+                </div>
+                <div class="collection-panel reveal" id="collection-street">
+                    <div class="collection-overlay"></div>
+                    <div class="collection-content">
+                        <h3>Street Prestige</h3>
+                        <p>Urban edge fused with luxury DNA. Bold chains, oversized frames, and raw energy.</p>
+                        <a href="#" class="btn-outline">Explore</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== BRAND STORY ======== -->
+    <section class="section brand-story" id="brand-story">
+        <div class="container brand-story-inner">
+            <div class="brand-story-text reveal">
+                <h2 class="section-title">The Vantique Story</h2>
+                <p>Born from a refusal to conform, Vantique was forged for the bold. We don't follow trends — we ignite
+                    them. Every piece in our atelier is a declaration: that luxury isn't quiet, style isn't safe, and
+                    power is always personal.</p>
+                <p>From the molten gold poured into our signature rings to the hand-finished bezels on our chronographs,
+                    Vantique is where heritage craftsmanship collides with fearless modern design.</p>
+                <div class="brand-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-target="12">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Years of Craft</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="40">0</span><span class="stat-suffix">K+</span>
+                        <span class="stat-label">Pieces Sold</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="86">0</span>
+                        <span class="stat-label">Countries</span>
+                    </div>
+                </div>
+            </div>
+            <div class="brand-story-visual reveal">
+                <div class="story-img-frame">
+                    <div
+                        style="width:100%;aspect-ratio:4/5;background:linear-gradient(145deg,#F5E6C8 0%,#C8A951 50%,#3D2E16 100%);border-radius:var(--radius)">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== CONTACT ======== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title reveal">Get in Touch</h2>
+            <p class="section-subtitle reveal">Questions, bespoke orders, or collaborations — we're listening.</p>
+            <form class="contact-form reveal" id="contact-form">
+                <div class="form-group">
+                    <input type="text" id="input-name" required />
+                    <label for="input-name">Your Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="input-email" required />
+                    <label for="input-email">Email Address</label>
+                </div>
+                <div class="form-group full-width">
+                    <textarea id="input-message" rows="4" required></textarea>
+                    <label for="input-message">Your Message</label>
+                </div>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ======== FOOTER ======== -->
+    <footer class="footer" id="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">Vantique</a>
+                <p>Rule Your Style.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigate</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#collections">Collections</a></li>
+                    <li><a href="#featured">Shop</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram" class="social-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" />
+                            <circle cx="12" cy="12" r="5" />
+                            <circle cx="17.5" cy="6.5" r="1.5" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter / X" class="social-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4l6.5 8L4 20h2l5.5-6.8L16 20h4l-6.8-8.5L20 4h-2l-5.2 6.3L8 4H4z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Pinterest" class="social-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M8 21c1-4 2-7 3-9s2-4 4-4 2 2 1 4-3 5-2 8" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Vantique. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
